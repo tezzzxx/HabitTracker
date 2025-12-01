@@ -1,0 +1,44 @@
+{
+  "name": "habittracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "tsc --noEmit && prettier --check .",
+    "test:commit": "prettier --write .",
+    "dev": "concurrently vite npm:dev:server",
+    "dev:server": "cd server && npm run dev",
+    "prepare": "husky",
+    "postinstall": "cd server && npm install --include=dev",
+    "build": "vite build",
+    "start": "cd server && npm start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tezzzxx/HabitTracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tezzzxx/HabitTracker/issues"
+  },
+  "homepage": "https://github.com/tezzzxx/HabitTracker#readme",
+  "dependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "husky": "^9.1.7",
+    "prettier": "^3.7.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6",
+    "vitest": "^4.0.14"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.21.0"
+  }
+}
